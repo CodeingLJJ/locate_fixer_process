@@ -1,338 +1,791 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="ADOgTZ9EE4bbYEzCROjE">
-    <mxGraphModel dx="2723" dy="1128" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1804" dy="703" grid="1" gridSize="1" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="WHT_heZVdbkRtXkSzF33-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;fillColor=#fff2cc;strokeColor=#d6b656;rotation=-180;direction=east;" value="" vertex="1">
-          <mxGeometry height="696" width="1062" x="240" y="140" as="geometry" />
+          <mxGeometry height="670" width="1062" x="231" y="230" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="" vertex="1">
-          <mxGeometry height="270" width="872" x="326" y="328" as="geometry" />
+        <mxCell id="WHT_heZVdbkRtXkSzF33-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;direction=east;" value="" vertex="1">
+          <mxGeometry height="412" width="872" x="326" y="328" as="geometry" />
         </mxCell>
         <mxCell id="WHT_heZVdbkRtXkSzF33-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="后侧电机" vertex="1">
           <mxGeometry height="30" width="60" x="1132" y="294" as="geometry" />
         </mxCell>
         <mxCell id="WHT_heZVdbkRtXkSzF33-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="前侧电机" vertex="1">
-          <mxGeometry height="30" width="60" x="1147" y="610" as="geometry" />
-        </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-5" edge="1" parent="1" source="WHT_heZVdbkRtXkSzF33-37" style="shape=link;endArrow=classic;html=1;rounded=0;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;exitX=0.907;exitY=0.585;exitPerimeter=0;" target="WHT_heZVdbkRtXkSzF33-2" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="356" y="398" as="sourcePoint" />
-            <mxPoint x="792.3699999999999" y="488" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-6" edge="1" parent="1" source="WHT_heZVdbkRtXkSzF33-55" style="shape=link;endArrow=classic;html=1;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="WHT_heZVdbkRtXkSzF33-2" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="356" y="533" as="sourcePoint" />
-            <mxPoint x="1028.37" y="508" as="targetPoint" />
-          </mxGeometry>
+          <mxGeometry height="30" width="60" x="1180" y="740" as="geometry" />
         </mxCell>
         <mxCell id="WHT_heZVdbkRtXkSzF33-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="后侧伺服&lt;div&gt;原点&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="100" x="306" y="421" as="geometry" />
+          <mxGeometry height="30" width="100" x="314" y="346" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="前侧伺服&lt;div&gt;原点0&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="100" x="306" y="548" as="geometry" />
-        </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-9" edge="1" parent="1" style="shape=link;endArrow=classic;html=1;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="357.99999999999955" y="533.1818180000009" as="sourcePoint" />
-            <mxPoint x="356" y="533" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-10" edge="1" parent="1" style="shape=link;endArrow=classic;html=1;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="357.99999999999955" y="397.6363640000018" as="sourcePoint" />
-            <mxPoint x="356" y="398" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-11" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;dashed=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="344" y="712" as="sourcePoint" />
-            <mxPoint x="344" y="294" as="targetPoint" />
-          </mxGeometry>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="前侧伺服&lt;div&gt;原点&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="100" x="306" y="700" as="geometry" />
         </mxCell>
         <mxCell id="WHT_heZVdbkRtXkSzF33-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="起始原点" vertex="1">
           <mxGeometry height="20" width="60" x="326" y="304" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="正" vertex="1">
-          <mxGeometry height="30" width="60" x="498" y="452" as="geometry" />
-        </mxCell>
         <mxCell id="WHT_heZVdbkRtXkSzF33-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="第一列" vertex="1">
-          <mxGeometry height="30" width="60" x="642" y="280" as="geometry" />
+          <mxGeometry height="30" width="60" x="650" y="438" as="geometry" />
         </mxCell>
         <mxCell id="WHT_heZVdbkRtXkSzF33-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="第二列" vertex="1">
-          <mxGeometry height="30" width="60" x="948" y="245.5" as="geometry" />
+          <mxGeometry height="30" width="60" x="1000" y="470" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="负" vertex="1">
-          <mxGeometry height="30" width="60" x="732" y="454" as="geometry" />
+        <mxCell id="WHT_heZVdbkRtXkSzF33-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="后侧原点1&lt;div&gt;传感器&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="144" x="564" y="340" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1;fontSize=40;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="消防门" vertex="1">
-          <mxGeometry height="30" width="288" x="522" y="878" as="geometry" />
+        <mxCell id="WHT_heZVdbkRtXkSzF33-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="前侧原点1&lt;div&gt;传感器&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="144" x="556" y="626.5" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-18" edge="1" parent="1" style="shape=link;endArrow=classic;html=1;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="322" y="532" as="sourcePoint" />
-            <mxPoint x="332" y="532" as="targetPoint" />
-          </mxGeometry>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-51" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="第一列中心距" vertex="1">
+          <mxGeometry height="30" width="60" x="606" y="505" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-19" edge="1" parent="1" style="shape=link;endArrow=classic;html=1;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="322" y="400" as="sourcePoint" />
-            <mxPoint x="332" y="400" as="targetPoint" />
-          </mxGeometry>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-55" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="24" width="36" x="628" y="668" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="顶升杆" vertex="1">
-          <mxGeometry height="30" width="60" x="368" y="451" as="geometry" />
+        <mxCell id="WHT_heZVdbkRtXkSzF33-85" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="241" width="56" x="510" y="420" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-21" connectable="0" parent="1" style="group" value="" vertex="1">
-          <mxGeometry height="327" width="36" x="538" y="310" as="geometry" />
+        <mxCell id="WHT_heZVdbkRtXkSzF33-21" connectable="0" parent="WHT_heZVdbkRtXkSzF33-85" style="group" value="" vertex="1">
+          <mxGeometry height="241" width="36" as="geometry" />
         </mxCell>
         <mxCell id="WHT_heZVdbkRtXkSzF33-22" parent="WHT_heZVdbkRtXkSzF33-21" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#050505, #330000);movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
-          <mxGeometry height="327" width="36" as="geometry" />
+          <mxGeometry height="240.99999999999997" width="36" as="geometry" />
         </mxCell>
         <mxCell id="WHT_heZVdbkRtXkSzF33-23" edge="1" parent="WHT_heZVdbkRtXkSzF33-21" source="WHT_heZVdbkRtXkSzF33-22" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=light-dark(#e50b0b, #FF0000);strokeWidth=3;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" target="WHT_heZVdbkRtXkSzF33-22" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="-414" y="116" as="sourcePoint" />
-            <mxPoint x="-364" y="66" as="targetPoint" />
+            <mxPoint x="-414" y="85.49235474006116" as="sourcePoint" />
+            <mxPoint x="-364" y="48.642201834862384" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="正" vertex="1">
-          <mxGeometry height="30" width="60" x="832" y="455.5" as="geometry" />
+        <mxCell id="WHT_heZVdbkRtXkSzF33-82" parent="WHT_heZVdbkRtXkSzF33-85" style="rounded=0;whiteSpace=wrap;html=1;" value="温度模组" vertex="1">
+          <mxGeometry height="84" width="20" x="36" y="157" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="负" vertex="1">
-          <mxGeometry height="30" width="60" x="1056" y="451" as="geometry" />
+        <mxCell id="WHT_heZVdbkRtXkSzF33-94" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="241" width="56" x="710" y="420" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-26" connectable="0" parent="1" style="group" value="" vertex="1">
-          <mxGeometry height="327" width="36" x="880" y="310" as="geometry" />
+        <mxCell id="WHT_heZVdbkRtXkSzF33-43" parent="WHT_heZVdbkRtXkSzF33-94" style="rounded=0;whiteSpace=wrap;html=1;container=0;" value="温度模组" vertex="1">
+          <mxGeometry height="68" width="20" y="173" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-27" parent="WHT_heZVdbkRtXkSzF33-26" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#050505, #330000);movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
-          <mxGeometry height="327" width="36" as="geometry" />
+        <mxCell id="WHT_heZVdbkRtXkSzF33-46" parent="WHT_heZVdbkRtXkSzF33-94" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#050505, #330000);movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;container=0;" value="" vertex="1">
+          <mxGeometry height="241" width="36" x="20" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-28" edge="1" parent="WHT_heZVdbkRtXkSzF33-26" source="WHT_heZVdbkRtXkSzF33-27" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=light-dark(#e50b0b, #FF0000);strokeWidth=3;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" target="WHT_heZVdbkRtXkSzF33-27" value="">
+        <mxCell id="WHT_heZVdbkRtXkSzF33-47" edge="1" parent="WHT_heZVdbkRtXkSzF33-94" source="WHT_heZVdbkRtXkSzF33-46" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=light-dark(#e50b0b, #FF0000);strokeWidth=3;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="WHT_heZVdbkRtXkSzF33-46" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="-414" y="116" as="sourcePoint" />
-            <mxPoint x="-364" y="66" as="targetPoint" />
+            <mxPoint x="-392" y="57.89393939393938" as="sourcePoint" />
+            <mxPoint x="-342" y="18.5" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-29" connectable="0" parent="1" style="group" value="" vertex="1">
-          <mxGeometry height="327" width="36" x="1036" y="314" as="geometry" />
+        <mxCell id="WHT_heZVdbkRtXkSzF33-95" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="241" width="56" x="850" y="420" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-30" parent="WHT_heZVdbkRtXkSzF33-29" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#050505, #330000);movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
-          <mxGeometry height="327" width="36" as="geometry" />
+        <mxCell id="WHT_heZVdbkRtXkSzF33-96" connectable="0" parent="WHT_heZVdbkRtXkSzF33-95" style="group" value="" vertex="1">
+          <mxGeometry height="241" width="36" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-31" edge="1" parent="WHT_heZVdbkRtXkSzF33-29" source="WHT_heZVdbkRtXkSzF33-30" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=light-dark(#e50b0b, #FF0000);strokeWidth=3;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" target="WHT_heZVdbkRtXkSzF33-30" value="">
+        <mxCell id="WHT_heZVdbkRtXkSzF33-97" parent="WHT_heZVdbkRtXkSzF33-96" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#050505, #330000);movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
+          <mxGeometry height="240.99999999999997" width="36" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-98" edge="1" parent="WHT_heZVdbkRtXkSzF33-96" source="WHT_heZVdbkRtXkSzF33-97" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=light-dark(#e50b0b, #FF0000);strokeWidth=3;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" target="WHT_heZVdbkRtXkSzF33-97" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="-414" y="116" as="sourcePoint" />
-            <mxPoint x="-364" y="66" as="targetPoint" />
+            <mxPoint x="-414" y="85.49235474006116" as="sourcePoint" />
+            <mxPoint x="-364" y="48.642201834862384" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="第一列中心距" vertex="1">
-          <mxGeometry height="30" width="60" x="954" y="656.5" as="geometry" />
+        <mxCell id="WHT_heZVdbkRtXkSzF33-99" parent="WHT_heZVdbkRtXkSzF33-95" style="rounded=0;whiteSpace=wrap;html=1;" value="温度模组" vertex="1">
+          <mxGeometry height="84" width="20" x="36" y="157" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-33" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fillColor=light-dark(#030303, #ededed);" value="" vertex="1">
-          <mxGeometry height="20" width="20" x="334" y="388" as="geometry" />
+        <mxCell id="WHT_heZVdbkRtXkSzF33-100" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="241" width="56" x="1050" y="420" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-34" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fillColor=light-dark(#030303, #ededed);" value="" vertex="1">
-          <mxGeometry height="20" width="20" x="334" y="520" as="geometry" />
+        <mxCell id="WHT_heZVdbkRtXkSzF33-101" parent="WHT_heZVdbkRtXkSzF33-100" style="rounded=0;whiteSpace=wrap;html=1;container=0;" value="温度模组" vertex="1">
+          <mxGeometry height="68" width="20" y="173" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="24" width="36" x="960" y="384" as="geometry" />
+        <mxCell id="WHT_heZVdbkRtXkSzF33-102" parent="WHT_heZVdbkRtXkSzF33-100" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#050505, #330000);movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;container=0;" value="" vertex="1">
+          <mxGeometry height="241" width="36" x="20" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-36" edge="1" parent="1" style="shape=link;endArrow=classic;html=1;rounded=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;exitX=0.907;exitY=0.585;exitPerimeter=0;" target="WHT_heZVdbkRtXkSzF33-37" value="">
+        <mxCell id="WHT_heZVdbkRtXkSzF33-103" edge="1" parent="WHT_heZVdbkRtXkSzF33-100" source="WHT_heZVdbkRtXkSzF33-102" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=light-dark(#e50b0b, #FF0000);strokeWidth=3;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="WHT_heZVdbkRtXkSzF33-102" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="356" y="398" as="sourcePoint" />
-            <mxPoint x="1198" y="396" as="targetPoint" />
+            <mxPoint x="-392" y="57.89393939393938" as="sourcePoint" />
+            <mxPoint x="-342" y="18.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-106" edge="1" parent="1" source="WHT_heZVdbkRtXkSzF33-110" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;shape=link;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="330" y="390" as="sourcePoint" />
+            <mxPoint x="1200" y="390" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="WHT_heZVdbkRtXkSzF33-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="24" width="36" x="616" y="384" as="geometry" />
+          <mxGeometry height="24" width="36" x="628" y="376" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="24" width="36" x="960" y="521" as="geometry" />
-        </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="后侧原点1&lt;div&gt;传感器&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="144" x="564" y="346" as="geometry" />
-        </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="后侧原点2&lt;div&gt;传感器&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="144" x="892" y="346" as="geometry" />
-        </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-41" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="后侧原点2&lt;div&gt;传感器&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="144" x="900" y="553" as="geometry" />
-        </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="前侧原点1&lt;div&gt;传感器&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="144" x="558" y="557" as="geometry" />
-        </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-43" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="温度模组" vertex="1">
-          <mxGeometry height="84" width="20" x="694" y="553" as="geometry" />
-        </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="温度模组" vertex="1">
-          <mxGeometry height="84" width="20" x="1014" y="557" as="geometry" />
-        </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-45" connectable="0" parent="1" style="group" value="" vertex="1">
-          <mxGeometry height="330" width="36" x="714" y="310" as="geometry" />
-        </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-46" parent="WHT_heZVdbkRtXkSzF33-45" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#050505, #330000);movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
-          <mxGeometry height="327" width="36" as="geometry" />
-        </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-47" edge="1" parent="WHT_heZVdbkRtXkSzF33-45" source="WHT_heZVdbkRtXkSzF33-46" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=light-dark(#e50b0b, #FF0000);strokeWidth=3;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" target="WHT_heZVdbkRtXkSzF33-46" value="">
+        <mxCell id="WHT_heZVdbkRtXkSzF33-109" edge="1" parent="1" source="WHT_heZVdbkRtXkSzF33-114" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;shape=link;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="-414" y="116" as="sourcePoint" />
-            <mxPoint x="-364" y="66" as="targetPoint" />
+            <mxPoint x="327" y="680" as="sourcePoint" />
+            <mxPoint x="1197" y="680" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-48" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="">
+        <mxCell id="WHT_heZVdbkRtXkSzF33-56" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="978" y="644.5" as="sourcePoint" />
-            <mxPoint x="978" y="278.5" as="targetPoint" />
+            <mxPoint x="636" y="770" as="sourcePoint" />
+            <mxPoint x="636" y="282" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-49" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="取&lt;div&gt;电&lt;/div&gt;&lt;div&gt;口&lt;/div&gt;" vertex="1">
-          <mxGeometry height="76" width="51" x="1147" y="429" as="geometry" />
-        </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-50" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="WHT_heZVdbkRtXkSzF33-51" value="">
+        <mxCell id="WHT_heZVdbkRtXkSzF33-112" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;shape=link;" target="WHT_heZVdbkRtXkSzF33-110" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="634" y="698" as="sourcePoint" />
-            <mxPoint x="639" y="280" as="targetPoint" />
+            <mxPoint x="320" y="388" as="sourcePoint" />
+            <mxPoint x="1200" y="390" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-51" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="第一列中心距" vertex="1">
-          <mxGeometry height="30" width="60" x="604" y="607" as="geometry" />
+        <mxCell id="WHT_heZVdbkRtXkSzF33-110" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeWidth=0;fontColor=light-dark(#0a0a0a, #ededed);fillColor=light-dark(#050505, #ededed);" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="340" y="376" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-52" edge="1" parent="1" source="WHT_heZVdbkRtXkSzF33-22" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+        <mxCell id="WHT_heZVdbkRtXkSzF33-115" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;shape=link;" target="WHT_heZVdbkRtXkSzF33-114" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="648" y="448" as="sourcePoint" />
-            <mxPoint x="556" y="254" as="targetPoint" />
+            <mxPoint x="320" y="680" as="sourcePoint" />
+            <mxPoint x="1197" y="680" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-53" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+        <mxCell id="WHT_heZVdbkRtXkSzF33-114" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeWidth=0;direction=south;fontColor=light-dark(#0a0a0a, #ededed);fillColor=#000000;gradientColor=default;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="340" y="668" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-116" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#f50505, #ededed);" value="前后侧原点不需要对齐" vertex="1">
+          <mxGeometry height="68" width="66" x="326" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-129" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="后侧原点2&lt;div&gt;传感器&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="144" x="910" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-130" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="前侧原点2&lt;div&gt;传感器&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="144" x="902" y="626.5" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-131" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="第一列中心距" vertex="1">
+          <mxGeometry height="30" width="60" x="952" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-132" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="24" width="36" x="974" y="668" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-133" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="24" width="36" x="974" y="376" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-134" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="558" y="266" as="sourcePoint" />
-            <mxPoint x="636" y="266" as="targetPoint" />
+            <mxPoint x="982" y="766" as="sourcePoint" />
+            <mxPoint x="982" y="254" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-54" edge="1" parent="1" style="shape=link;endArrow=classic;html=1;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="WHT_heZVdbkRtXkSzF33-55" value="">
+        <mxCell id="WHT_heZVdbkRtXkSzF33-137" edge="1" parent="1" source="WHT_heZVdbkRtXkSzF33-22" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="356" y="533" as="sourcePoint" />
-            <mxPoint x="1198" y="531" as="targetPoint" />
+            <mxPoint x="530" y="420" as="sourcePoint" />
+            <mxPoint x="528" y="283" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-55" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="24" width="36" x="616" y="520" as="geometry" />
-        </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-56" edge="1" parent="1" source="WHT_heZVdbkRtXkSzF33-51" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="">
+        <mxCell id="WHT_heZVdbkRtXkSzF33-138" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="639" y="650" as="sourcePoint" />
-            <mxPoint x="636" y="254" as="targetPoint" />
+            <mxPoint x="529" y="770" as="sourcePoint" />
+            <mxPoint x="529" y="650" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-57" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ly=Y1-Y2" vertex="1">
-          <mxGeometry height="30" width="60" x="564" y="274" as="geometry" />
+        <mxCell id="WHT_heZVdbkRtXkSzF33-139" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Y1" vertex="1">
+          <mxGeometry height="30" width="60" x="608" y="257" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-58" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+        <mxCell id="WHT_heZVdbkRtXkSzF33-140" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Y2" vertex="1">
+          <mxGeometry height="30" width="60" x="498" y="257" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-141" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="X1" vertex="1">
+          <mxGeometry height="30" width="60" x="616" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-142" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="X2" vertex="1">
+          <mxGeometry height="30" width="60" x="498" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-143" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="556" y="693" as="sourcePoint" />
-            <mxPoint x="556" y="637" as="targetPoint" />
+            <mxPoint x="533" y="758" as="sourcePoint" />
+            <mxPoint x="635" y="758" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-59" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="X1" vertex="1">
-          <mxGeometry height="30" width="60" x="609" y="698" as="geometry" />
-        </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-60" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="X2" vertex="1">
-          <mxGeometry height="30" width="60" x="526" y="698" as="geometry" />
-        </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-61" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+        <mxCell id="WHT_heZVdbkRtXkSzF33-144" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="555" y="692" as="sourcePoint" />
-            <mxPoint x="633" y="692" as="targetPoint" />
+            <mxPoint x="531" y="294" as="sourcePoint" />
+            <mxPoint x="633" y="294" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-62" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Lx=X1-X2" vertex="1">
-          <mxGeometry height="30" width="60" x="564" y="656.5" as="geometry" />
+        <mxCell id="WHT_heZVdbkRtXkSzF33-145" parent="1" style="rounded=0;whiteSpace=wrap;html=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;fillColor=#fff2cc;strokeColor=#d6b656;rotation=-180;direction=east;" value="" vertex="1">
+          <mxGeometry height="670" width="1062" x="240" y="1080" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-63" connectable="0" parent="1" style="group;fillColor=light-dark(#d47816, #36210a);strokeColor=#d79b00;" value="" vertex="1">
-          <mxGeometry height="327" width="36" x="480" y="314" as="geometry" />
+        <mxCell id="WHT_heZVdbkRtXkSzF33-146" parent="1" style="rounded=0;whiteSpace=wrap;html=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;direction=east;" value="" vertex="1">
+          <mxGeometry height="412" width="872" x="335" y="1178" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-64" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;strokeColor=#6c8ebf;" value="" vertex="1">
-          <mxGeometry height="327" width="36" x="480" y="314" as="geometry" />
+        <mxCell id="WHT_heZVdbkRtXkSzF33-147" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="后侧电机" vertex="1">
+          <mxGeometry height="30" width="60" x="1141" y="1144" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-65" edge="1" parent="1" source="WHT_heZVdbkRtXkSzF33-64" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=light-dark(#e50b0b, #FF0000);strokeWidth=3;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" target="WHT_heZVdbkRtXkSzF33-64" value="">
+        <mxCell id="WHT_heZVdbkRtXkSzF33-148" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="前侧电机" vertex="1">
+          <mxGeometry height="30" width="60" x="1189" y="1590" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-149" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="后侧伺服&lt;div&gt;原点&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="100" x="323" y="1196" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-150" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="前侧伺服&lt;div&gt;原点&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="100" x="315" y="1550" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-151" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="起始原点" vertex="1">
+          <mxGeometry height="20" width="60" x="335" y="1154" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-152" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="第一列" vertex="1">
+          <mxGeometry height="30" width="60" x="659" y="1288" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-153" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="第二列" vertex="1">
+          <mxGeometry height="30" width="60" x="1009" y="1320" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-154" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="后侧原点1&lt;div&gt;传感器&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="144" x="573" y="1190" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-155" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="前侧原点1&lt;div&gt;传感器&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="144" x="567" y="1548" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-156" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="第一列中心距" vertex="1">
+          <mxGeometry height="30" width="60" x="615" y="1355" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-157" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="24" width="36" x="637" y="1518" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-158" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="241" width="56" x="519" y="1270" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-159" connectable="0" parent="WHT_heZVdbkRtXkSzF33-158" style="group" value="" vertex="1">
+          <mxGeometry height="241" width="36" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-160" parent="WHT_heZVdbkRtXkSzF33-159" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#050505, #330000);movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
+          <mxGeometry height="240.99999999999997" width="36" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-161" edge="1" parent="WHT_heZVdbkRtXkSzF33-159" source="WHT_heZVdbkRtXkSzF33-160" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=light-dark(#e50b0b, #FF0000);strokeWidth=3;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" target="WHT_heZVdbkRtXkSzF33-160" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="66" y="430" as="sourcePoint" />
-            <mxPoint x="116" y="380" as="targetPoint" />
+            <mxPoint x="-414" y="85.49235474006116" as="sourcePoint" />
+            <mxPoint x="-364" y="48.642201834862384" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-66" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+        <mxCell id="WHT_heZVdbkRtXkSzF33-162" parent="WHT_heZVdbkRtXkSzF33-158" style="rounded=0;whiteSpace=wrap;html=1;" value="温度模组" vertex="1">
+          <mxGeometry height="84" width="20" x="36" y="157" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-163" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="241" width="56" x="719" y="1270" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-164" parent="WHT_heZVdbkRtXkSzF33-163" style="rounded=0;whiteSpace=wrap;html=1;container=0;" value="温度模组" vertex="1">
+          <mxGeometry height="68" width="20" y="173" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-165" parent="WHT_heZVdbkRtXkSzF33-163" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#050505, #330000);movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;container=0;" value="" vertex="1">
+          <mxGeometry height="241" width="36" x="20" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-166" edge="1" parent="WHT_heZVdbkRtXkSzF33-163" source="WHT_heZVdbkRtXkSzF33-165" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=light-dark(#e50b0b, #FF0000);strokeWidth=3;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="WHT_heZVdbkRtXkSzF33-165" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="498" y="310" as="sourcePoint" />
-            <mxPoint x="498" y="254" as="targetPoint" />
+            <mxPoint x="-392" y="57.89393939393938" as="sourcePoint" />
+            <mxPoint x="-342" y="18.5" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-67" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+        <mxCell id="WHT_heZVdbkRtXkSzF33-167" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="241" width="56" x="859" y="1270" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-168" connectable="0" parent="WHT_heZVdbkRtXkSzF33-167" style="group" value="" vertex="1">
+          <mxGeometry height="241" width="36" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-169" parent="WHT_heZVdbkRtXkSzF33-168" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#050505, #330000);movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
+          <mxGeometry height="240.99999999999997" width="36" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-170" edge="1" parent="WHT_heZVdbkRtXkSzF33-168" source="WHT_heZVdbkRtXkSzF33-169" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=light-dark(#e50b0b, #FF0000);strokeWidth=3;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" target="WHT_heZVdbkRtXkSzF33-169" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="498" y="693" as="sourcePoint" />
-            <mxPoint x="498" y="637" as="targetPoint" />
+            <mxPoint x="-414" y="85.49235474006116" as="sourcePoint" />
+            <mxPoint x="-364" y="48.642201834862384" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-68" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+        <mxCell id="WHT_heZVdbkRtXkSzF33-171" parent="WHT_heZVdbkRtXkSzF33-167" style="rounded=0;whiteSpace=wrap;html=1;" value="温度模组" vertex="1">
+          <mxGeometry height="84" width="20" x="36" y="157" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-172" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="241" width="56" x="1059" y="1270" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-173" parent="WHT_heZVdbkRtXkSzF33-172" style="rounded=0;whiteSpace=wrap;html=1;container=0;" value="温度模组" vertex="1">
+          <mxGeometry height="68" width="20" y="173" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-174" parent="WHT_heZVdbkRtXkSzF33-172" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#050505, #330000);movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;container=0;" value="" vertex="1">
+          <mxGeometry height="241" width="36" x="20" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-175" edge="1" parent="WHT_heZVdbkRtXkSzF33-172" source="WHT_heZVdbkRtXkSzF33-174" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=light-dark(#e50b0b, #FF0000);strokeWidth=3;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="WHT_heZVdbkRtXkSzF33-174" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="501" y="692" as="sourcePoint" />
-            <mxPoint x="555" y="692" as="targetPoint" />
+            <mxPoint x="-392" y="57.89393939393938" as="sourcePoint" />
+            <mxPoint x="-342" y="18.5" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-69" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+        <mxCell id="WHT_heZVdbkRtXkSzF33-176" edge="1" parent="1" source="WHT_heZVdbkRtXkSzF33-181" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;shape=link;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="501" y="266" as="sourcePoint" />
-            <mxPoint x="555" y="266" as="targetPoint" />
+            <mxPoint x="339" y="1240" as="sourcePoint" />
+            <mxPoint x="1209" y="1240" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-70" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="X3" vertex="1">
-          <mxGeometry height="30" width="60" x="466" y="698" as="geometry" />
+        <mxCell id="WHT_heZVdbkRtXkSzF33-177" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="24" width="36" x="637" y="1226" as="geometry" />
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-71" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="X3=X1-Z/2&lt;div&gt;X4=X1-Z/2&lt;/div&gt;" vertex="1">
-          <mxGeometry height="45" width="94" x="465" y="716" as="geometry" />
-        </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-72" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#f60404, #ededed);fontStyle=1" value="Z：目标电芯正负极中心距" vertex="1">
-          <mxGeometry height="30" width="160" x="432" y="752" as="geometry" />
-        </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-73" connectable="0" parent="1" style="group;fillColor=#dae8fc;strokeColor=#6c8ebf;container=0;" value="" vertex="1">
-          <mxGeometry height="327" width="36" x="432" y="314" as="geometry" />
-        </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-74" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;strokeColor=#82b366;" value="" vertex="1">
-          <mxGeometry height="327" width="36" x="432" y="314" as="geometry" />
-        </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-75" edge="1" parent="1" source="WHT_heZVdbkRtXkSzF33-74" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=light-dark(#e50b0b, #FF0000);strokeWidth=3;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" target="WHT_heZVdbkRtXkSzF33-74" value="">
+        <mxCell id="WHT_heZVdbkRtXkSzF33-178" edge="1" parent="1" source="WHT_heZVdbkRtXkSzF33-183" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;shape=link;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="18" y="430" as="sourcePoint" />
-            <mxPoint x="68" y="380" as="targetPoint" />
+            <mxPoint x="336" y="1530" as="sourcePoint" />
+            <mxPoint x="1206" y="1530" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-76" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+        <mxCell id="WHT_heZVdbkRtXkSzF33-179" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="450" y="310" as="sourcePoint" />
-            <mxPoint x="450" y="254" as="targetPoint" />
+            <mxPoint x="645" y="1620" as="sourcePoint" />
+            <mxPoint x="645" y="1132" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-77" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+        <mxCell id="WHT_heZVdbkRtXkSzF33-180" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;shape=link;" target="WHT_heZVdbkRtXkSzF33-181" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="450" y="697" as="sourcePoint" />
-            <mxPoint x="450" y="641" as="targetPoint" />
+            <mxPoint x="329" y="1238" as="sourcePoint" />
+            <mxPoint x="1209" y="1240" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-78" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+        <mxCell id="WHT_heZVdbkRtXkSzF33-181" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeWidth=0;fontColor=light-dark(#0a0a0a, #ededed);fillColor=light-dark(#f20202, #ededed);" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="349" y="1226" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-182" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;shape=link;" target="WHT_heZVdbkRtXkSzF33-183" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="450" y="266" as="sourcePoint" />
-            <mxPoint x="498" y="266" as="targetPoint" />
+            <mxPoint x="329" y="1530" as="sourcePoint" />
+            <mxPoint x="1206" y="1530" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-79" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;" value="">
+        <mxCell id="WHT_heZVdbkRtXkSzF33-183" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeWidth=0;direction=south;fontColor=light-dark(#0a0a0a, #ededed);fillColor=light-dark(#ff0000, #ededed);gradientColor=none;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="349" y="1518" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-184" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#f50505, #ededed);" value="前后侧原点不需要对齐" vertex="1">
+          <mxGeometry height="68" width="66" x="335" y="1350" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-185" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="后侧原点2&lt;div&gt;传感器&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="144" x="919" y="1190" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-186" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="前侧原点2&lt;div&gt;传感器&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="144" x="911" y="1476.5" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-187" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="第一列中心距" vertex="1">
+          <mxGeometry height="30" width="60" x="961" y="1355" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-188" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="24" width="36" x="983" y="1518" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-189" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="24" width="36" x="983" y="1226" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-190" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="450" y="692" as="sourcePoint" />
-            <mxPoint x="498" y="692" as="targetPoint" />
+            <mxPoint x="991" y="1616" as="sourcePoint" />
+            <mxPoint x="991" y="1104" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="WHT_heZVdbkRtXkSzF33-80" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="X4" vertex="1">
-          <mxGeometry height="30" width="60" x="420" y="698" as="geometry" />
+        <mxCell id="WHT_heZVdbkRtXkSzF33-191" edge="1" parent="1" source="WHT_heZVdbkRtXkSzF33-160" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="539" y="1270" as="sourcePoint" />
+            <mxPoint x="537" y="1133" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-192" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="538" y="1620" as="sourcePoint" />
+            <mxPoint x="538" y="1500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-193" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Y1" vertex="1">
+          <mxGeometry height="30" width="60" x="617" y="1107" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-194" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Y2" vertex="1">
+          <mxGeometry height="30" width="60" x="507" y="1107" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-195" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="X1" vertex="1">
+          <mxGeometry height="30" width="60" x="625" y="1620" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-196" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="X2" vertex="1">
+          <mxGeometry height="30" width="60" x="507" y="1620" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-197" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="542" y="1608" as="sourcePoint" />
+            <mxPoint x="644" y="1608" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-198" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="540" y="1144" as="sourcePoint" />
+            <mxPoint x="642" y="1144" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-223" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="92" width="55" x="352" y="1446" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-224" edge="1" parent="WHT_heZVdbkRtXkSzF33-223" source="WHT_heZVdbkRtXkSzF33-225" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="WHT_heZVdbkRtXkSzF33-228">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="46" y="83" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-225" parent="WHT_heZVdbkRtXkSzF33-223" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.database;whiteSpace=wrap;container=0;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;顶升" vertex="1">
+          <mxGeometry height="58" width="18" x="37" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-226" edge="1" parent="WHT_heZVdbkRtXkSzF33-223" source="WHT_heZVdbkRtXkSzF33-227" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="WHT_heZVdbkRtXkSzF33-228">
+          <mxGeometry relative="1" x="0.0141" as="geometry">
+            <Array as="points">
+              <mxPoint x="9" y="60" />
+              <mxPoint x="9" y="83" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-227" parent="WHT_heZVdbkRtXkSzF33-223" style="rounded=0;whiteSpace=wrap;html=1;container=0;" value="激光" vertex="1">
+          <mxGeometry height="60" width="23" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-228" parent="WHT_heZVdbkRtXkSzF33-223" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#050505, #ededed);" value="" vertex="1">
+          <mxGeometry height="18" width="10" x="19" y="74" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-229" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="91.5" width="55.5" x="346" y="1230" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-221" edge="1" parent="WHT_heZVdbkRtXkSzF33-229" source="WHT_heZVdbkRtXkSzF33-201" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;exitPerimeter=0;" target="WHT_heZVdbkRtXkSzF33-218">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="8" y="9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-201" parent="WHT_heZVdbkRtXkSzF33-229" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.database;whiteSpace=wrap;container=0;rotation=180;direction=west;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;顶升&lt;div&gt;&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="58" width="18" y="18" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-219" edge="1" parent="WHT_heZVdbkRtXkSzF33-229" source="WHT_heZVdbkRtXkSzF33-203" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="WHT_heZVdbkRtXkSzF33-218">
+          <mxGeometry relative="1" x="0.0141" as="geometry">
+            <Array as="points">
+              <mxPoint x="46" y="31" />
+              <mxPoint x="46" y="9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-203" parent="WHT_heZVdbkRtXkSzF33-229" style="rounded=0;whiteSpace=wrap;html=1;container=0;rotation=180;direction=west;" value="激光" vertex="1">
+          <mxGeometry height="60" width="23" x="32.5" y="31.5" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-218" parent="WHT_heZVdbkRtXkSzF33-229" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#050505, #ededed);rotation=180;direction=west;container=0;" value="" vertex="1">
+          <mxGeometry height="18" width="10" x="25" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-237" parent="1" style="rounded=0;whiteSpace=wrap;html=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;fillColor=#fff2cc;strokeColor=#d6b656;rotation=-180;direction=east;" value="" vertex="1">
+          <mxGeometry height="670" width="1062" x="234" y="1981" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-238" parent="1" style="rounded=0;whiteSpace=wrap;html=1;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;direction=east;" value="" vertex="1">
+          <mxGeometry height="412" width="872" x="329" y="2079" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-239" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="后侧电机" vertex="1">
+          <mxGeometry height="30" width="60" x="1135" y="2045" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-240" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="前侧电机" vertex="1">
+          <mxGeometry height="30" width="60" x="1183" y="2491" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-241" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="后侧伺服&lt;div&gt;原点&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="100" x="317" y="2097" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-242" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="前侧伺服&lt;div&gt;原点&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="100" x="309" y="2451" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-243" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="起始原点" vertex="1">
+          <mxGeometry height="20" width="60" x="329" y="2055" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-244" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="第一列" vertex="1">
+          <mxGeometry height="30" width="60" x="653" y="2189" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-245" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="第二列" vertex="1">
+          <mxGeometry height="30" width="60" x="1003" y="2221" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-246" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="后侧原点1&lt;div&gt;传感器&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="144" x="567" y="2091" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-247" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="前侧原点1&lt;div&gt;传感器&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="144" x="566" y="2448" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-248" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="第一列中心距" vertex="1">
+          <mxGeometry height="30" width="60" x="609" y="2256" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-249" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="24" width="36" x="631" y="2419" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-250" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="241" width="56" x="513" y="2171" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-251" connectable="0" parent="WHT_heZVdbkRtXkSzF33-250" style="group" value="" vertex="1">
+          <mxGeometry height="241" width="36" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-252" parent="WHT_heZVdbkRtXkSzF33-251" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#050505, #330000);movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
+          <mxGeometry height="240.99999999999997" width="36" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-253" edge="1" parent="WHT_heZVdbkRtXkSzF33-251" source="WHT_heZVdbkRtXkSzF33-252" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=light-dark(#e50b0b, #FF0000);strokeWidth=3;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" target="WHT_heZVdbkRtXkSzF33-252" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-414" y="85.49235474006116" as="sourcePoint" />
+            <mxPoint x="-364" y="48.642201834862384" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-254" parent="WHT_heZVdbkRtXkSzF33-250" style="rounded=0;whiteSpace=wrap;html=1;" value="温度模组" vertex="1">
+          <mxGeometry height="84" width="20" x="36" y="157" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-255" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="241" width="56" x="713" y="2171" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-256" parent="WHT_heZVdbkRtXkSzF33-255" style="rounded=0;whiteSpace=wrap;html=1;container=0;" value="温度模组" vertex="1">
+          <mxGeometry height="68" width="20" y="173" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-257" parent="WHT_heZVdbkRtXkSzF33-255" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#050505, #330000);movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;container=0;" value="" vertex="1">
+          <mxGeometry height="241" width="36" x="20" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-258" edge="1" parent="WHT_heZVdbkRtXkSzF33-255" source="WHT_heZVdbkRtXkSzF33-257" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=light-dark(#e50b0b, #FF0000);strokeWidth=3;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="WHT_heZVdbkRtXkSzF33-257" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-392" y="57.89393939393938" as="sourcePoint" />
+            <mxPoint x="-342" y="18.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-259" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="241" width="56" x="853" y="2171" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-260" connectable="0" parent="WHT_heZVdbkRtXkSzF33-259" style="group" value="" vertex="1">
+          <mxGeometry height="241" width="36" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-261" parent="WHT_heZVdbkRtXkSzF33-260" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#050505, #330000);movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
+          <mxGeometry height="240.99999999999997" width="36" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-262" edge="1" parent="WHT_heZVdbkRtXkSzF33-260" source="WHT_heZVdbkRtXkSzF33-261" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=light-dark(#e50b0b, #FF0000);strokeWidth=3;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" target="WHT_heZVdbkRtXkSzF33-261" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-414" y="85.49235474006116" as="sourcePoint" />
+            <mxPoint x="-364" y="48.642201834862384" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-263" parent="WHT_heZVdbkRtXkSzF33-259" style="rounded=0;whiteSpace=wrap;html=1;" value="温度模组" vertex="1">
+          <mxGeometry height="84" width="20" x="36" y="157" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-264" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="241" width="56" x="1053" y="2171" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-265" parent="WHT_heZVdbkRtXkSzF33-264" style="rounded=0;whiteSpace=wrap;html=1;container=0;" value="温度模组" vertex="1">
+          <mxGeometry height="68" width="20" y="173" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-266" parent="WHT_heZVdbkRtXkSzF33-264" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#050505, #330000);movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;container=0;" value="" vertex="1">
+          <mxGeometry height="241" width="36" x="20" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-267" edge="1" parent="WHT_heZVdbkRtXkSzF33-264" source="WHT_heZVdbkRtXkSzF33-266" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=light-dark(#e50b0b, #FF0000);strokeWidth=3;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" target="WHT_heZVdbkRtXkSzF33-266" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-392" y="57.89393939393938" as="sourcePoint" />
+            <mxPoint x="-342" y="18.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-268" edge="1" parent="1" source="WHT_heZVdbkRtXkSzF33-273" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;shape=link;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="333" y="2141" as="sourcePoint" />
+            <mxPoint x="1203" y="2141" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-269" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="24" width="36" x="631" y="2127" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-270" edge="1" parent="1" source="WHT_heZVdbkRtXkSzF33-275" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;shape=link;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="330" y="2431" as="sourcePoint" />
+            <mxPoint x="1200" y="2431" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-271" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="639" y="2521" as="sourcePoint" />
+            <mxPoint x="639" y="2033" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-272" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;shape=link;" target="WHT_heZVdbkRtXkSzF33-273" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="323" y="2139" as="sourcePoint" />
+            <mxPoint x="1203" y="2141" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-273" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeWidth=0;fontColor=light-dark(#0a0a0a, #ededed);fillColor=light-dark(#f20202, #ededed);" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="343" y="2127" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-274" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;shape=link;" target="WHT_heZVdbkRtXkSzF33-275" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="323" y="2431" as="sourcePoint" />
+            <mxPoint x="1200" y="2431" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-275" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;strokeWidth=0;direction=south;fontColor=light-dark(#0a0a0a, #ededed);fillColor=light-dark(#ff0000, #ededed);gradientColor=none;" value="" vertex="1">
+          <mxGeometry height="24" width="24" x="343" y="2419" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-276" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#f50505, #ededed);" value="前后侧原点不需要对齐" vertex="1">
+          <mxGeometry height="68" width="66" x="329" y="2251" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-277" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="后侧原点2&lt;div&gt;传感器&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="144" x="913" y="2091" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-278" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" value="前侧原点2&lt;div&gt;传感器&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="144" x="905" y="2377.5" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-279" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;direction=east;" value="第一列中心距" vertex="1">
+          <mxGeometry height="30" width="60" x="955" y="2256" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-280" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="24" width="36" x="977" y="2419" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-281" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="24" width="36" x="977" y="2127" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-282" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="985" y="2517" as="sourcePoint" />
+            <mxPoint x="985" y="2005" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-283" edge="1" parent="1" source="WHT_heZVdbkRtXkSzF33-252" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="533" y="2171" as="sourcePoint" />
+            <mxPoint x="531" y="2034" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-284" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="532" y="2521" as="sourcePoint" />
+            <mxPoint x="532" y="2401" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-285" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Y1" vertex="1">
+          <mxGeometry height="30" width="60" x="611" y="2008" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-286" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Y2" vertex="1">
+          <mxGeometry height="30" width="60" x="501" y="2008" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-287" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="X1" vertex="1">
+          <mxGeometry height="30" width="60" x="619" y="2521" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-288" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="X2" vertex="1">
+          <mxGeometry height="30" width="60" x="501" y="2521" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-289" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="536" y="2509" as="sourcePoint" />
+            <mxPoint x="638" y="2509" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-290" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="534" y="2045" as="sourcePoint" />
+            <mxPoint x="636" y="2045" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-291" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="92" width="55" x="346" y="2347" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-292" edge="1" parent="WHT_heZVdbkRtXkSzF33-291" source="WHT_heZVdbkRtXkSzF33-293" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="WHT_heZVdbkRtXkSzF33-296">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="46" y="83" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-293" parent="WHT_heZVdbkRtXkSzF33-291" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.database;whiteSpace=wrap;container=0;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;顶升" vertex="1">
+          <mxGeometry height="58" width="18" x="37" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-294" edge="1" parent="WHT_heZVdbkRtXkSzF33-291" source="WHT_heZVdbkRtXkSzF33-295" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="WHT_heZVdbkRtXkSzF33-296">
+          <mxGeometry relative="1" x="0.0141" as="geometry">
+            <Array as="points">
+              <mxPoint x="9" y="60" />
+              <mxPoint x="9" y="83" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-295" parent="WHT_heZVdbkRtXkSzF33-291" style="rounded=0;whiteSpace=wrap;html=1;container=0;" value="激光" vertex="1">
+          <mxGeometry height="60" width="23" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-296" parent="WHT_heZVdbkRtXkSzF33-291" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#050505, #ededed);" value="" vertex="1">
+          <mxGeometry height="18" width="10" x="19" y="74" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-297" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="91.5" width="55.5" x="340" y="2131" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-298" edge="1" parent="WHT_heZVdbkRtXkSzF33-297" source="WHT_heZVdbkRtXkSzF33-299" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;exitPerimeter=0;" target="WHT_heZVdbkRtXkSzF33-302">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="8" y="9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-299" parent="WHT_heZVdbkRtXkSzF33-297" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.database;whiteSpace=wrap;container=0;rotation=180;direction=west;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;顶升&lt;div&gt;&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="58" width="18" y="18" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-300" edge="1" parent="WHT_heZVdbkRtXkSzF33-297" source="WHT_heZVdbkRtXkSzF33-301" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="WHT_heZVdbkRtXkSzF33-302">
+          <mxGeometry relative="1" x="0.0141" as="geometry">
+            <Array as="points">
+              <mxPoint x="46" y="31" />
+              <mxPoint x="46" y="9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-301" parent="WHT_heZVdbkRtXkSzF33-297" style="rounded=0;whiteSpace=wrap;html=1;container=0;rotation=180;direction=west;" value="激光" vertex="1">
+          <mxGeometry height="60" width="23" x="32.5" y="31.5" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-302" parent="WHT_heZVdbkRtXkSzF33-297" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#050505, #ededed);rotation=180;direction=west;container=0;" value="" vertex="1">
+          <mxGeometry height="18" width="10" x="25" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-303" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="91.5" width="55.5" x="603" y="2130" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-304" edge="1" parent="WHT_heZVdbkRtXkSzF33-303" source="WHT_heZVdbkRtXkSzF33-305" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;exitPerimeter=0;" target="WHT_heZVdbkRtXkSzF33-308">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="8" y="9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-305" parent="WHT_heZVdbkRtXkSzF33-303" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.database;whiteSpace=wrap;container=0;rotation=180;direction=west;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;顶升&lt;div&gt;&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="58" width="18" y="18" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-306" edge="1" parent="WHT_heZVdbkRtXkSzF33-303" source="WHT_heZVdbkRtXkSzF33-307" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="WHT_heZVdbkRtXkSzF33-308">
+          <mxGeometry relative="1" x="0.0141" as="geometry">
+            <Array as="points">
+              <mxPoint x="46" y="31" />
+              <mxPoint x="46" y="9" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-307" parent="WHT_heZVdbkRtXkSzF33-303" style="rounded=0;whiteSpace=wrap;html=1;container=0;rotation=180;direction=west;" value="激光" vertex="1">
+          <mxGeometry height="60" width="23" x="32.5" y="31.5" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-308" parent="WHT_heZVdbkRtXkSzF33-303" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#050505, #ededed);rotation=180;direction=west;container=0;" value="" vertex="1">
+          <mxGeometry height="18" width="10" x="25" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-315" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="92" width="55" x="609" y="2347" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-316" edge="1" parent="WHT_heZVdbkRtXkSzF33-315" source="WHT_heZVdbkRtXkSzF33-317" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="WHT_heZVdbkRtXkSzF33-320">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="46" y="83" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-317" parent="WHT_heZVdbkRtXkSzF33-315" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.database;whiteSpace=wrap;container=0;" value="&lt;div&gt;&lt;br&gt;&lt;/div&gt;顶升" vertex="1">
+          <mxGeometry height="58" width="18" x="37" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-318" edge="1" parent="WHT_heZVdbkRtXkSzF33-315" source="WHT_heZVdbkRtXkSzF33-319" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="WHT_heZVdbkRtXkSzF33-320">
+          <mxGeometry relative="1" x="0.0141" as="geometry">
+            <Array as="points">
+              <mxPoint x="9" y="60" />
+              <mxPoint x="9" y="83" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-319" parent="WHT_heZVdbkRtXkSzF33-315" style="rounded=0;whiteSpace=wrap;html=1;container=0;" value="激光" vertex="1">
+          <mxGeometry height="60" width="23" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-320" parent="WHT_heZVdbkRtXkSzF33-315" style="rounded=0;whiteSpace=wrap;html=1;fillColor=light-dark(#050505, #ededed);" value="" vertex="1">
+          <mxGeometry height="18" width="10" x="19" y="74" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-321" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="取电口" vertex="1">
+          <mxGeometry height="57" width="54" x="1147" y="2251" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-322" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ly=abs(Y1-Y2)" vertex="1">
+          <mxGeometry height="30" width="102" x="533.5" y="2050" as="geometry" />
+        </mxCell>
+        <mxCell id="WHT_heZVdbkRtXkSzF33-323" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Lx=abs(X1-X2)" vertex="1">
+          <mxGeometry height="30" width="102" x="536" y="2509" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
